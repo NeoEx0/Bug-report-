@@ -1,0 +1,983 @@
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_1595876588.mod line: 7
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_1836457943.mod line: 8
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_1873097578.mod line: 8
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_1918281610.mod line: 7
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_2288335512.mod line: 8
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_2409209888.mod line: 7
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_2626285356.mod line: 7
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_2641256974.mod line: 8
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_2645707091.mod line: 7
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_2719075597.mod line: 16
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_2888119865.mod line: 7
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_2923834739.mod line: 6
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_3334835860.mod line: 8
+[18:11:02][dlc.cpp:339]: Invalid supported_version in  file: mod/ugc_3589156746.mod line: 7
+[18:11:04][localize.cpp:1975]: Localization file 'localisation/english/adastra_ages_l_english.yml' should be in in utf-8-bom encoding
+[18:11:04][localization_reader.cpp:83]: Missing UTF8 BOM in localisation/english/adastra_ages_l_english.yml
+[18:14:46][game_singleobjectdatabase.h:170]: Object with key: is_regular_empire already exists, using the one at  file: common/scripted_triggers/zz_adastra_scripted_triggers.txt line: 7
+[18:14:46][game_singleobjectdatabase.h:170]: Object with key: is_low_tech_start already exists, using the one at  file: common/scripted_triggers/zz_adastra_scripted_triggers.txt line: 63
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_fire
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_fire_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_stone_tools
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_stone_tools_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_hunting
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_hunting_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_cave_art
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_cave_art_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_language
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_language_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_seasons
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_seasons_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_pigments
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_pigments_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_cordage
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_cordage_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_shelter
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_shelter_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_burial
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_burial_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_cooking
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_cooking_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_clan
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_clan_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_hafting
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_hafting_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_lunar_count
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_lunar_count_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_storytelling
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_storytelling_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_grinding
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_grinding_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_weaving
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_weaving_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_bow
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_bow_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_exchange
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_exchange_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_canoe
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_canoe_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_salt
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_salt_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_village
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_village_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_agriculture
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_agriculture_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_pottery
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_pottery_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_domestication
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_domestication_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_bronze
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_bronze_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_writing
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_writing_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_first_city
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_first_city_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_calendar
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_calendar_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_measures
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_measures_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_irrigation
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_irrigation_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_priesthood
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_priesthood_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_wheel
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_wheel_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_sail
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_sail_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_plough
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_plough_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_brewing
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_brewing_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_kingship
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_kingship_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_fired_brick
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_fired_brick_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_lever
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_lever_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_lost_wax
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_lost_wax_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_sexagesimal
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_sexagesimal_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_faience
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_faience_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_shield_wall
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_shield_wall_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_empire
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_empire_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_trade_colony
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_trade_colony_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_chariot
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_chariot_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_surveying
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_surveying_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_medicine
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_medicine_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_dyes
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_dyes_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_diplomacy
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_diplomacy_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_iron
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_iron_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_law
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_law_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_coinage
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_coinage_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_astronomy
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_astronomy_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_geometry
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_geometry_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_glass
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_glass_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_aqueduct
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_aqueduct_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_alphabet
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_alphabet_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_standing_army
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_standing_army_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_star_catalogue
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_star_catalogue_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_atomism
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_atomism_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_water_clock
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_water_clock_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_pulley
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_pulley_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_lodestone
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_lodestone_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_cavalry
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_cavalry_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_tax_register
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_tax_register_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_clinical_medicine
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_clinical_medicine_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_philosophy
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_philosophy_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_silk_road
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_silk_road_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_trireme
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_trireme_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_crucible_steel
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_crucible_steel_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_roman_road
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_roman_road_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_lighthouse
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_lighthouse_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_bellows
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_bellows_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_concrete
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_concrete_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_crop_rotation
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_crop_rotation_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_mills
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_mills_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_stone_architecture
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_stone_architecture_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_scholasticism
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_scholasticism_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_guilds
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_guilds_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_algebra
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_algebra_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_optics
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_optics_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_heavy_plough
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_heavy_plough_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_hospices
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_hospices_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_cartography
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_cartography_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_stirrup
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_stirrup_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_paper_mill
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_paper_mill_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_distillation
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_distillation_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_translation_movement
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_translation_movement_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_astrolabe
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_astrolabe_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_gunpowder
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_gunpowder_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_horse_collar
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_horse_collar_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_trigonometry
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_trigonometry_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_crop_diffusion
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_crop_diffusion_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_paper_money
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_paper_money_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_blast_furnace
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_blast_furnace_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_compass
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_compass_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_caravanserai
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_caravanserai_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_stern_rudder
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_stern_rudder_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_impetus
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_impetus_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_printing
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_printing_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_experimental_method
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_experimental_method_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_anatomy
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_anatomy_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_mechanics
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_mechanics_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_banking
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_banking_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_chemistry
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_chemistry_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_metallurgy_casting
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_metallurgy_casting_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_clockwork
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_clockwork_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_double_entry
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_double_entry_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_navigation
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_navigation_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_telescope
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_telescope_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_heliocentrism
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_heliocentrism_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_magnetism
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_magnetism_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_vacuum_pump
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_vacuum_pump_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_universal_gravitation
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_universal_gravitation_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_microscope
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_microscope_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_new_crops
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_new_crops_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_pike_and_shot
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_pike_and_shot_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_joint_stock
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_joint_stock_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_permanent_embassy
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_permanent_embassy_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_caravel
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_caravel_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_canal_lock
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_canal_lock_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_bastion_fort
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_bastion_fort_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_deep_mining
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_deep_mining_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_clear_glass
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_clear_glass_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_steam_engine
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_steam_engine_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_coal
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_coal_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_railways
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_railways_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_telegraph
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_telegraph_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_sanitation
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_sanitation_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_gas_lighting
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_gas_lighting_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_electromagnetism
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_electromagnetism_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_machine_tools
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_machine_tools_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_census
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_census_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_anesthesia
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_anesthesia_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_photography
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_photography_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_selective_breeding
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_selective_breeding_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_canals
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_canals_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_spinning_jenny
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_spinning_jenny_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_political_economy
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_political_economy_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_iron_bridge
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_iron_bridge_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_balloon
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_balloon_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_mass_conscription
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_mass_conscription_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_vaccine_cowpox
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_vaccine_cowpox_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_scientific_expeditions
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_scientific_expeditions_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_atomic_theory
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_atomic_theory_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_steamship
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_steamship_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_fraunhofer_lines
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_fraunhofer_lines_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_difference_engine
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_difference_engine_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_abolition
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_abolition_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_bessemer
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_bessemer_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_thermodynamics
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_thermodynamics_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_fertilizers
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_fertilizers_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_labour_law
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_labour_law_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_periodic_table
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_periodic_table_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_refrigeration
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_refrigeration_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_germ_theory
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_germ_theory_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_universal_suffrage
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_universal_suffrage_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_electricity
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_electricity_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_social_insurance
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_social_insurance_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_synthetic_dye
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_synthetic_dye_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_spectroscopy
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_spectroscopy_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_antiseptic_surgery
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_antiseptic_surgery_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_dynamite
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_dynamite_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_general_staff
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_general_staff_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_dynamo
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_dynamo_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_telephone
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_telephone_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_ocean_liner
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_ocean_liner_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_machine_gun
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_machine_gun_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_steel_frame
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_steel_frame_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_colonial_partition
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_colonial_partition_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_radio_waves
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_radio_waves_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_punch_cards
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_punch_cards_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_x_rays
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_x_rays_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_steam_turbine
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_steam_turbine_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_radio
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_radio_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_aviation
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_aviation_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_antibiotics
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_antibiotics_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_mass_education
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_mass_education_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_quantum_theory
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_quantum_theory_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_haber
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_haber_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_plastics
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_plastics_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_epidemiology
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_epidemiology_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_assembly_line
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_assembly_line_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_petrochemistry
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_petrochemistry_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_jet_engine
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_jet_engine_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_television
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_television_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_relativity
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_relativity_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_atomic_nucleus
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_atomic_nucleus_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_cosmic_rays
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_cosmic_rays_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_expanding_universe
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_expanding_universe_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_radar
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_radar_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_cryptanalysis
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_cryptanalysis_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_polar_exploration
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_polar_exploration_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_vitamins
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_vitamins_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_blood_transfusion
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_blood_transfusion_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_propaganda
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_propaganda_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_total_war
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_total_war_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_reinforced_concrete
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_reinforced_concrete_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_tractor
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_tractor_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_fission
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_fission_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_electronics
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_electronics_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_vaccination
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_vaccination_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_radio_astronomy
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_radio_astronomy_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_containers
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_containers_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_human_rights
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_human_rights_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_computing
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_computing_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_cooperation
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_cooperation_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_nuclear_medicine
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_nuclear_medicine_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_sounding_rocket
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_sounding_rocket_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_transistor
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_transistor_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_decolonization
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_decolonization_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_welfare_state
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_welfare_state_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_information_theory
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_information_theory_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_deterrence
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_deterrence_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_suburbs
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_suburbs_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_civil_aviation
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_civil_aviation_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_dna_structure
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_dna_structure_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_maser
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_maser_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_nuclear_submarine
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_nuclear_submarine_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_solar_cell
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_solar_cell_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_desegregation
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_desegregation_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_motorways
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_motorways_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_magnetic_storage
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_magnetic_storage_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_ballistic_missile
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_ballistic_missile_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_rocketry
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_rocketry_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_remote_sensing
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_remote_sensing_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_genetics
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_genetics_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_satellites
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_satellites_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_microprocessor
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_microprocessor_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_networks
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_networks_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_ecology
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_ecology_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_green_revolution
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_green_revolution_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_superconductivity
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_superconductivity_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_laser
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_laser_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_chaos_theory
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_chaos_theory_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_quarks
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_quarks_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_plate_tectonics
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_plate_tectonics_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_cosmic_background
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_cosmic_background_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_fiber_optics
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_fiber_optics_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_birth_control
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_birth_control_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_transplant
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_transplant_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_hotline
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_hotline_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_deep_sea
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_deep_sea_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_civil_rights
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_civil_rights_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_manned_flight
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_manned_flight_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_lunar_landing
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_lunar_landing_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_ion_drive
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_ion_drive_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_heat_shield
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_heat_shield_desc
+[18:14:48][technology.cpp:375]: Missing technology localization: tech_adastra_industrial_robot
+[18:14:48][technology.cpp:381]: Missing technology localization: tech_adastra_industrial_robot_desc
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_basic_science_lab_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 4
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_basic_industry already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 32
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mechanized_mining already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 58
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_industrial_farming already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 80
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_assault_armies already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 96
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_power_plant_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 112
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_planetary_government already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 128
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_basic_health already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 157
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_fission_power already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 175
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_planetary_defenses already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 216
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_missiles_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 250
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_flak_batteries_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 272
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_pd_tracking_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 298
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_lasers_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 324
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_holo_entertainment already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 352
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_exploration already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 387
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_thrusters_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 430
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_solar_panel_network already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 484
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_construction already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 520
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_defense_station_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 591
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_ship_armor_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 628
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_shields_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 671
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_reactor_boosters_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 714
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_corvettes already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 746
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_starbase_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 798
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_starbase_2 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 844
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_colonization_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 897
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_interplanetary_commerce already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 956
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mass_drivers_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 990
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_hydroponics already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 1034
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_hyper_drive_1 already exists, using the one at  file: common/technology/zzz_adastra_tech_overrides.txt line: 1117
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_arcane_deciphering already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 16
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_archeology_lab_ancrel already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 62
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_archaeostudies already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 116
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_rift_sphere already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 177
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_astral_harvesting already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 200
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mauler_build_speed already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 284
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mauler_growth_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 324
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mauler_growth_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 392
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_build_speed already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 454
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_growth_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 494
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_growth_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 557
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_bio_healing_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 616
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_bio_healing_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 655
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_bio_evasion_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 694
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_bio_fire_rate_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 733
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_bio_fire_rate_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 772
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_bio_confuser_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 811
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_bio_confuser_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 850
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_bio_anti_evasion_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 889
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_bio_anti_fire_rate_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 928
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_weaver_bio_anti_fire_rate_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 967
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_storm_manipulation already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1006
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_industrial_storm_protection already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1060
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_advanced_industrial_storm_protection already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1139
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_storm_prediction_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1197
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_ship_hull_storm_breaker_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1270
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_ship_hull_storm_breaker_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1331
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_ship_storm_weapons_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1389
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_ship_storm_weapons_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1450
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_gargantuan_evolution already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1506
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_repeatable_lcluster_clue already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1535
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_experimental_subspace_navigation already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1577
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_destroyers already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1618
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_corvette_build_speed already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1685
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_corvette_hull_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1737
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_corvette_hull_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1787
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_destroyer_build_speed already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1848
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_destroyer_hull_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1896
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_starbase_3 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 1946
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_modular_engineering already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2021
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_strike_craft_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2068
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_strike_craft_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2124
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_ship_armor_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2173
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_ship_armor_3 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2225
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_crystal_armor_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2274
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_armor_hardeners_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2301
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_thrusters_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2327
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_defense_platform_hull_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2387
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_powered_exoskeletons already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2421
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_mining_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2469
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_mining_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2513
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_mining_3 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2557
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_mining_4 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2598
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mining_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2639
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mining_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2688
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mineral_purification_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2726
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mineral_purification_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2778
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_alloys_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2825
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_advanced_metallurgy_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2874
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_luxuries_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2901
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_engineering_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2943
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_engineering_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 2998
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_robotic_workers already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3054
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_droid_workers already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3126
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_integrated_cybernetics already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3197
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_afterburners_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3256
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_assembly_pattern already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3298
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_housing_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3342
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mass_drivers_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3377
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mass_drivers_3 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3448
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_autocannons_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3516
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_missiles_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3590
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_missiles_3 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3644
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_swarmer_missiles_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3695
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_torpedoes_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3763
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_pyroclastic_resonation already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3824
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_alloy_fossilization already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3842
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_orbital_maneuvers already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3860
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_cryovault already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3882
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_living_test_subjects already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3901
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_cloaking_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3926
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_detection_array already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 3989
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_assisted_detection already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4033
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_unusual_senses already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4078
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_new_numbers already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4108
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_trinary_computing already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4133
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_atmospheric_orbital_mechanics already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4159
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_predatory_tactics already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4199
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_satisfying_insults already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4244
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_compact_living already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4282
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_alien_topography already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4313
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_xeno_aesthetics already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4359
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_lost_building_methods already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4391
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_supreme_alloy already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4417
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_ordered_retreat already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4442
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_temple_of_transportation already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4467
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_galactic_archivism already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4492
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_gravity_wells already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4537
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_gravity_snare_capacity_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4577
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_alien_cloning already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4603
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_improved_incubators already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4659
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_boarding_cables already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4731
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_controlled_mutations already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4752
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_thrusters_bio_integration already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4797
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_hyper_drive_bio_integration already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4821
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_sensors_bio_integration already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4845
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_combat_computers_bio_integration already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4869
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_orbital_arc_furnace already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4893
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_dyson_swarm already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 4960
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_orbital_trash_dispersal already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5033
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_waystation_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5058
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_planetary_engineering already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5147
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_dyson_gun already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5199
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_hyper_relays already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5260
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_basic_science_lab_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5348
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_curator_lab already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5400
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_archeology_lab already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5451
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_science_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5505
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_science_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5549
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_science_3 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5593
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_science_4 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5634
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_physics_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5675
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_physics_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5730
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_administrative_ai already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5786
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_cryostasis_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5837
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_self_aware_logic already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5883
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_automated_exploration already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 5929
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_combat_computers_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6007
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_auxiliary_fire_control already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6071
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_consumer_good_refinement_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6102
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_encryption_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6134
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_encryption_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6179
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_decryption_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6221
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_decryption_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6266
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_fusion_power already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6308
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_cold_fusion_power already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6374
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_reactor_boosters_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6435
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_reactor_boosters_3 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6465
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_shields_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6495
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_shields_3 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6548
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_shield_rechargers_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6595
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_shield_hardeners_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6621
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_sensors_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6647
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_power_plant_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6759
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_power_plant_3 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6805
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_power_hub_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6849
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_power_hub_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6905
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_hyper_drive_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 6955
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_ftl_inhibitor already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7032
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_lasers_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7068
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_lasers_3 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7138
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_plasma_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7205
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_disruptors_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7279
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_pd_tracking_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7347
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mining_drone_weapon_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7394
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_cloud_weapon_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7435
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_psionic_suppression already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7465
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_trading already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7549
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_eco_simulation already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7583
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_gene_crops already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7687
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_food_processing_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7774
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_society_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7886
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_society_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 7944
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_alien_life_studies already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8003
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_colonization_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8102
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_colonization_3 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8131
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_frontier_health already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8160
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_frontier_hospital already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8199
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mountain_range already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8238
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_volcano already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8310
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_dangerous_wildlife already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8390
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_dense_jungle already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8460
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_quicksand_basin already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8532
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_noxious_swamp already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8604
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_massive_glacier already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8676
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_toxic_kelp already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8748
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_deep_sinkhole already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8820
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_terrestrial_sculpting already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 8892
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_volcanic_forge already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9009
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_volcanic_terraforming already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9044
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_genome_mapping already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9125
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_vitality_boosters already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9203
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_epigenetic_triggers already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9265
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_cloning already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9380
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_gene_banks already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9441
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_doctrine_fleet_size_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9500
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_doctrine_fleet_size_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9545
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_interstellar_fleet_traditions already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9583
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_doctrine_navy_size_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9616
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_doctrine_navy_size_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9661
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_ground_defense_planning already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9699
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_global_defense_grid already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9752
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_galactic_ambitions already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9805
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_interstellar_campaigns already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9853
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_planetary_unification already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9911
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_colonial_centralization already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 9974
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_planetary_infrastructure_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10020
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_subdermal_stimulation already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10084
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_adaptive_bureaucracy already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10141
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_effective_bureaucracy already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10190
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_colonial_bureaucracy already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10237
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_living_state already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10285
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_autonomous_agents already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10336
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_neural_implants already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10384
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_artificial_moral_codes already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10455
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_unity_of_purpose already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10487
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_hyper_entertainment_forum already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10519
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_cultural_heritage already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10557
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_heritage_site already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10610
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_holographic_rituals already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10660
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_hive_cluster already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10701
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_wilderness_cluster already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10724
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_penal_colonies already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10745
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_resort_colonies already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10793
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_slave_colonies already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10825
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_federation_code already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10872
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_xeno_diplomacy already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 10954
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_capital_productivity_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11016
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_xeno_linguistics already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11052
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_node_reformatting_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11097
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_node_culling_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11172
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_bio_reactor already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11274
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_bio_reactor_2 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11318
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_amoeba_strike_craft_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11359
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_space_whale_weapon_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11387
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_enhanced_cryosleep_sedatives already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11418
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mine_betharian already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11439
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mine_volatile_motes already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11472
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_volatile_motes already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11537
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mine_exotic_gases already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11589
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_exotic_gases already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11655
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_mine_rare_crystals already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11706
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_rare_crystals already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11775
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_nanite_transmutation already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11827
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_robomodding_m already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11874
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_robomodding already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11917
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_robomodding_points_1 already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 11979
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_adaptive_combat_algorithms already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 12039
+[18:14:48][game_singleobjectdatabase.h:170]: Object with key: tech_micro_replicators already exists, using the one at  file: common/technology/zzz_adastra_tier1_overrides.txt line: 12069
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_robot_assembly_complex already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 12
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_necrophage_elevation_chamber already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 200
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_necrophage_house_of_apotheosis already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 356
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_clone_army_clone_vat already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 497
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_posthumous_employment_center already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 709
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_automation_technician_2 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 789
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_automation_miner_2 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 871
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_automation_farmer_2 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 953
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_automation_2 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 1055
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_noble_estates already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 1121
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_order_keep already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 1193
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_order_castle already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 1314
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_psi_corps already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 1372
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_gaiaseeders_1 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 1479
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_gaiaseeders_2 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 1571
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_gaiaseeders_3 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 1653
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_gaiaseeders_4 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 1734
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_gaiaseeders_pc_gaia already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 1828
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_farming_districts_4 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 1946
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_mining_districts_4 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 2018
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_generator_districts_4 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 2090
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_foundry_1 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 2162
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_foundry_3 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 2265
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_factory_3 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 2331
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_foundry_upkeep_1 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 2407
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_foundry_efficiency_1 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 2500
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_factory_upkeep_1 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 2607
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_factory_efficiency_1 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 2701
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_offworld_expedition_hub already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 2809
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_shroud_observatory_1 already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 2886
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_ranger_lodge already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 2959
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_maintenance_depot already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 3123
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_luxury_residence already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 3190
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_toxic_bath already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 3290
+[18:14:51][game_singleobjectdatabase.h:170]: Object with key: building_dread_encampment already exists, using the one at  file: common/buildings/zzz_adastra_building_ages.txt line: 3386
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: zone_industrial already exists, using the one at  file: common/zones/zzz_adastra_zone_ages.txt line: 11
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: zone_foundry already exists, using the one at  file: common/zones/zzz_adastra_zone_ages.txt line: 112
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: zone_factory already exists, using the one at  file: common/zones/zzz_adastra_zone_ages.txt line: 209
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: zone_research_unity already exists, using the one at  file: common/zones/zzz_adastra_zone_ages.txt line: 301
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: zone_research already exists, using the one at  file: common/zones/zzz_adastra_zone_ages.txt line: 398
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: zone_research_physics already exists, using the one at  file: common/zones/zzz_adastra_zone_ages.txt line: 495
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: zone_research_society already exists, using the one at  file: common/zones/zzz_adastra_zone_ages.txt line: 583
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: zone_research_engineering already exists, using the one at  file: common/zones/zzz_adastra_zone_ages.txt line: 671
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: zone_unity already exists, using the one at  file: common/zones/zzz_adastra_zone_ages.txt line: 759
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: zone_unity_spiritualist already exists, using the one at  file: common/zones/zzz_adastra_zone_ages.txt line: 870
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: zone_fortress already exists, using the one at  file: common/zones/zzz_adastra_zone_ages.txt line: 969
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: zone_trade already exists, using the one at  file: common/zones/zzz_adastra_zone_ages.txt line: 1053
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: district_city already exists, using the one at  file: common/districts/zzz_adastra_district_ages.txt line: 12
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: district_generator already exists, using the one at  file: common/districts/zzz_adastra_district_ages.txt line: 217
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: district_mining already exists, using the one at  file: common/districts/zzz_adastra_district_ages.txt line: 347
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: district_farming already exists, using the one at  file: common/districts/zzz_adastra_district_ages.txt line: 494
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: col_capital already exists, using the one at  file: common/colony_types/zzz_adastra_colony_types.txt line: 14
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: col_capital_foundry already exists, using the one at  file: common/colony_types/zzz_adastra_colony_types.txt line: 71
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: col_capital_factory already exists, using the one at  file: common/colony_types/zzz_adastra_colony_types.txt line: 144
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: col_capital_trade already exists, using the one at  file: common/colony_types/zzz_adastra_colony_types.txt line: 218
+[18:14:52][game_singleobjectdatabase.h:170]: Object with key: col_capital_extraction already exists, using the one at  file: common/colony_types/zzz_adastra_colony_types.txt line: 271
+[18:14:54][game_singleobjectdatabase.h:170]: Object with key: constructor already exists, using the one at  file: common/ship_sizes/zzz_adastra_ship_sizes.txt line: 15
+[18:14:54][game_singleobjectdatabase.h:170]: Object with key: colonizer already exists, using the one at  file: common/ship_sizes/zzz_adastra_ship_sizes.txt line: 120
+[18:14:54][game_singleobjectdatabase.h:170]: Object with key: science already exists, using the one at  file: common/ship_sizes/zzz_adastra_ship_sizes.txt line: 406
+[18:14:56][game_singleobjectdatabase.h:170]: Object with key: action_improve_relation already exists, using the one at  file: common/diplomatic_actions/zzz_adastra_diplomacy.txt line: 10
+[18:14:56][game_singleobjectdatabase.h:170]: Object with key: action_harm_relation already exists, using the one at  file: common/diplomatic_actions/zzz_adastra_diplomacy.txt line: 139
+[18:14:56][game_singleobjectdatabase.h:170]: Object with key: action_form_research_agreement already exists, using the one at  file: common/diplomatic_actions/zzz_adastra_diplomacy.txt line: 268
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: cb_claim already exists, using the one at  file: common/casus_belli/zzz_adastra_casus_belli.txt line: 27
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: cb_subjugation already exists, using the one at  file: common/casus_belli/zzz_adastra_casus_belli.txt line: 66
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: cb_humiliation already exists, using the one at  file: common/casus_belli/zzz_adastra_casus_belli.txt line: 124
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: cb_ideology already exists, using the one at  file: common/casus_belli/zzz_adastra_casus_belli.txt line: 189
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: cb_containment already exists, using the one at  file: common/casus_belli/zzz_adastra_casus_belli.txt line: 264
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: cb_subject already exists, using the one at  file: common/casus_belli/zzz_adastra_casus_belli.txt line: 307
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: cb_counterattack already exists, using the one at  file: common/casus_belli/zzz_adastra_casus_belli.txt line: 332
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: cb_allegiance already exists, using the one at  file: common/casus_belli/zzz_adastra_casus_belli.txt line: 376
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: wg_plunder already exists, using the one at  file: common/war_goals/zzz_adastra_war_goals.txt line: 27
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: wg_plunder_raid already exists, using the one at  file: common/war_goals/zzz_adastra_war_goals.txt line: 95
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: wg_subjugation already exists, using the one at  file: common/war_goals/zzz_adastra_war_goals.txt line: 166
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: wg_tribute already exists, using the one at  file: common/war_goals/zzz_adastra_war_goals.txt line: 404
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: wg_force_ideology already exists, using the one at  file: common/war_goals/zzz_adastra_war_goals.txt line: 541
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: wg_humiliation already exists, using the one at  file: common/war_goals/zzz_adastra_war_goals.txt line: 766
+[18:15:06][game_singleobjectdatabase.h:170]: Object with key: wg_bring_into_the_fold already exists, using the one at  file: common/war_goals/zzz_adastra_war_goals.txt line: 872
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_105 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 4
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_105_1 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 44
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_110 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 74
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_111 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 102
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_112 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 127
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_125 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 152
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_210 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 173
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_211 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 201
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_212 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 226
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_325_1 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 251
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_430 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 278
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_500 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 307
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_505 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 337
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_515 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 362
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_525 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 388
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_530 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 416
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_535 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 444
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: conquest_focus_540 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 472
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: core_focus_102 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 502
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: core_focus_106 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 524
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: core_focus_106_1 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 557
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: core_focus_108 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 626
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: core_focus_110 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 661
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: core_focus_122 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 696
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: core_focus_122_1 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 733
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: core_focus_124 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 770
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: core_focus_124_1 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 807
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: core_focus_136 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 844
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: core_focus_136_2 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 869
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: development_focus_100 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 894
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: development_focus_130 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 922
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: development_focus_220 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 944
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: development_focus_315 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 966
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: development_focus_320 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 990
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: development_focus_400 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 1016
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: development_focus_420 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 1051
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: development_focus_425 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 1078
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: development_focus_435 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 1109
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: development_focus_525 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 1138
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: exploration_focus_100 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 1168
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: exploration_focus_105 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 1196
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: exploration_focus_200 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 1217
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: exploration_focus_220 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 1245
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: exploration_focus_325 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 1267
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: exploration_focus_425 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 1293
+[18:15:07][game_singleobjectdatabase.h:170]: Object with key: exploration_focus_600 already exists, using the one at  file: common/country_focus/focus_cards/zz_adastra_focus_overrides.txt line: 1322
+[18:15:12][empire_flag.cpp:918]: could not find normal-sized texture "flags/darkspace/ds_extradimensional_01.dds"  file: user_empire_designs_v3.4.txt line: 913
+[18:15:12][empire_flag.cpp:924]: could not find map-sized texture "flags/darkspace/map/ds_extradimensional_01.dds"  file: user_empire_designs_v3.4.txt line: 913
+[18:15:12][empire_flag.cpp:918]: could not find normal-sized texture "flags/darkspace/ds_unknown.dds"  file: user_empire_designs_v3.4.txt line: 1080
+[18:15:12][empire_flag.cpp:924]: could not find map-sized texture "flags/darkspace/map/ds_unknown.dds"  file: user_empire_designs_v3.4.txt line: 1080
+[18:15:12][empire_flag.cpp:918]: could not find normal-sized texture "flags/flusionian/eawaf_posada_flag.dds"  file: user_empire_designs_v3.4.txt line: 1385
+[18:15:12][empire_flag.cpp:924]: could not find map-sized texture "flags/flusionian/map/eawaf_posada_flag.dds"  file: user_empire_designs_v3.4.txt line: 1385
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_adaptability already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 9
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_aptitude already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 61
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_archivism already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 109
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_mercantile already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 163
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_diplomacy already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 203
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_discovery already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 266
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_domestication already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 320
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_domination already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 368
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_enmity already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 418
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_expansion already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 524
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_unyielding already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 592
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_harmony already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 660
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_logistics already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 720
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_politics already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 760
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_prosperity already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 831
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_statecraft already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 882
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_subterfuge already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 930
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_supremacy already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 975
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_synchronicity already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1041
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_versatility already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1077
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_cloning already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1113
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_cybernetics already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1153
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_cybernetics_assimilator already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1193
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_genetics already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1222
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_modularity already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1260
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_mutation already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1299
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_nanotech already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1340
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_psionics already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1380
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_psionics_shroud already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1421
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_purity already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1460
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_synthetics already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1501
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_virtuality already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1548
+[18:15:13][game_singleobjectdatabase.h:170]: Object with key: tradition_dummy already exists, using the one at  file: common/tradition_categories/zzz_adastra_tradition_overrides.txt line: 1588
+[18:15:15][game_singleobjectdatabase.h:170]: Object with key: grand_archive_0 already exists, using the one at  file: common/megastructures/zzz_adastra_grand_archive.txt line: 15
+[18:15:46][portraitobject.cpp:722]: Failed to find portrait selector ds_spec_caretaker
+[18:15:46][component.cpp:538]: Country United MARMANNNNNN Mandate cannot build any component in the component set power_core for design Temp Construction Ship and size constructor
+[18:15:46][country.cpp:11490]: invalid component template for ship design "Temp Construction Ship", Growth Stage 0 on set "Power Core"
+[18:15:46][component.cpp:538]: Country United MARMANNNNNN Mandate cannot build any component in the component set thruster_components for design Temp Construction Ship and size constructor
+[18:15:46][country.cpp:11490]: invalid component template for ship design "Temp Construction Ship", Growth Stage 0 on set "Thrusters"
+[18:15:46][component.cpp:538]: Country United MARMANNNNNN Mandate cannot build any component in the component set power_core for design Temp Transport Ship and size transport
+[18:15:46][country.cpp:11490]: invalid component template for ship design "Temp Transport Ship", Growth Stage 0 on set "Power Core"
+[18:15:46][component.cpp:538]: Country United MARMANNNNNN Mandate cannot build any component in the component set thruster_components for design Temp Transport Ship and size transport
+[18:15:46][country.cpp:11490]: invalid component template for ship design "Temp Transport Ship", Growth Stage 0 on set "Thrusters"
+[18:15:46][component.cpp:538]: Country United MARMANNNNNN Mandate cannot build any component in the component set power_core for design Temp Defense Station and size military_station_medium
+[18:15:46][country.cpp:11490]: invalid component template for ship design "Temp Defense Station", Growth Stage 0 on set "Power Core"
+[18:15:46][component.cpp:538]: Country United MARMANNNNNN Mandate cannot build any component in the component set power_core for design Temp Fortress and size military_station_large
+[18:15:46][country.cpp:11490]: invalid component template for ship design "Temp Fortress", Growth Stage 0 on set "Power Core"
+[18:15:55][empire_flag.cpp:918]: could not find normal-sized texture "flags/darkspace/ds_extradimensional_01.dds"  file: galaxy_configuration_command line: 1
+[18:15:55][empire_flag.cpp:924]: could not find map-sized texture "flags/darkspace/map/ds_extradimensional_01.dds"  file: galaxy_configuration_command line: 1
+[18:15:55][empire_flag.cpp:918]: could not find normal-sized texture "flags/darkspace/ds_unknown.dds"  file: galaxy_configuration_command line: 1
+[18:15:55][empire_flag.cpp:924]: could not find map-sized texture "flags/darkspace/map/ds_unknown.dds"  file: galaxy_configuration_command line: 1
+[18:15:55][empire_flag.cpp:918]: could not find normal-sized texture "flags/flusionian/eawaf_posada_flag.dds"  file: galaxy_configuration_command line: 1
+[18:15:55][empire_flag.cpp:924]: could not find map-sized texture "flags/flusionian/map/eawaf_posada_flag.dds"  file: galaxy_configuration_command line: 1
+[18:15:56][component.cpp:538]: Country  cannot build any component in the component set power_core for design Temp Construction Ship and size constructor
+[18:15:56][component.cpp:538]: Country  cannot build any component in the component set thruster_components for design Temp Construction Ship and size constructor
+[18:15:56][component.cpp:538]: Country  cannot build any component in the component set power_core for design Temp Transport Ship and size transport
+[18:15:56][component.cpp:538]: Country  cannot build any component in the component set thruster_components for design Temp Transport Ship and size transport
+[18:15:56][component.cpp:538]: Country  cannot build any component in the component set power_core for design Temp Defense Station and size military_station_medium
+[18:15:56][component.cpp:538]: Country  cannot build any component in the component set power_core for design Temp Fortress and size military_station_large
+[18:15:56][galaxy_generator.cpp:575]: Trying to create a ship for ship size starbase_starport that doesn't have a design
+[18:15:56][galaxy_generator.cpp:548]: Failed to create starbase
+[18:27:24][portraitobject.cpp:722]: Failed to find portrait selector 
+[18:31:55][eventscope.cpp:3392]: Script error, add_intel: 'prev.target' is invalid at  file: events/nemesis_operations_events_1.txt line: 5499
+[18:42:34][game_text.cpp:1549]: Unknown promotion `this` in text: this.solar_system.GetName]
+[18:42:34][game_text.cpp:1549]: Unknown promotion `solar_system` in text: solar_system.GetName]
+[18:42:34][game_text.cpp:1291]: Unknown property `GetName` in text: GetName]
